@@ -86,3 +86,7 @@ Revisit the app online to receive the update.
 FILES
 index.html, style.css, app.js, database.js, service-worker.js, manifest.json,
 icon-192.png, icon-512.png.
+
+
+TO DO
+Add a map to the app.
